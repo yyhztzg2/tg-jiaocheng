@@ -1,0 +1,26 @@
+title: TG 成品号教程合集
+description: Telegram 老号/成品号使用、登录、SMS Fee 解决等实战教程。完整版见 tgmaihao.com
+url: "https://yyhztzg2.github.io"
+baseurl: "/tg-jiaocheng"
+
+theme: jekyll-theme-cayman
+
+# 导航/品牌
+github:
+  is_project_page: true
+
+# SEO
+lang: zh-CN
+author: TGmaihao
+
+# 不被默认排除的文件
+include:
+  - "*.md"
+
+# 默认 layout
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
